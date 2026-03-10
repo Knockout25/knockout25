@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align='center'>👋 Olá, eu sou Caio Rodrigo Nunes Silva</h1>
+<p align='justify'> 📚 Estudante do terceiro ano de <b>Desenvolvimento de Sistemas</b> na <b>ETEC de São José dos Campos</b>.
 
-<!--
-**Knockout25/knockout25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 Apaixonado por tecnologia e pelo seu papel na sociedade, especialmente quando se conecta com <b>arte, entretenimento e criatividade</b>. Para mim, a tecnologia é uma ferramenta poderosa para **desenvolver soluções, contar histórias, divertir pessoas e dar vida a novas ideias**.
 
-Here are some ideas to get you started:
+🧠 Estou sempre em busca de aprender coisas novas, experimentar diferentes ferramentas e desenvolver projetos que <b>unam programação, criatividade e entretenimento</b>.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<center>
+<div>
+<h2>Habilidades:</h2>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,cs,py,php,mysql&perline=7" width="500px"/>
+</div>
+</center>
+
+<div align='center'>
+<h2></h2>
+</div>
+</center>
